@@ -1,8 +1,9 @@
 
 ##Post tutorial: Issues and solutions (summarised)
 
-i - issue, 
-s - solution
+**(i) : issue**
+
+**(s) : solution**
 
 ####Twitter API
 1. (i) Actual Twitter API key given in the tutorial is in the codebase: 
